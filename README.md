@@ -64,8 +64,7 @@ Claude:
 4. runs `scripts/export_conversation.py` to build the page and the zip, then deletes the
    temporary zip from Downloads.
 
-Prefer to do it by hand? Use **Export** in the session's menu in the desktop app (it saves a
-`session-export-*.zip` to Downloads), then run the script yourself:
+Already have a `session-export-*.zip`? You can run the script yourself:
 
 ```bash
 python export-conversation/scripts/export_conversation.py --zip session-export-XXXX.zip --dest . --title "My project"
